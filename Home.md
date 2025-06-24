@@ -1,1 +1,3 @@
-Welcome to the ChessLLM wiki!
+[[Основная информация|Основа]]
+
+
