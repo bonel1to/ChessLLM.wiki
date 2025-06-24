@@ -35,7 +35,7 @@
 ## 🛠️ Установка и запуск
 
 1. **Скачайте и распакуйте** проект в удобную папку.
-2. **Получите API-ключ** на [openrouter.ai](https://openrouter.ai/settings/keys).
+2. **Получите API-ключ** на [openrouter](https://openrouter.ai/settings/keys).
 3. **Создайте файл** `.env` в корне проекта и поместите ключ таким образом:
    ```env
    OPENROUTER_API_KEY=ваш_ключ_сюда
