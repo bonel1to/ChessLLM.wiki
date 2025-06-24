@@ -1,4 +1,4 @@
-# Chess Game — Wiki
+# Chess Game LLM
 
 ---
 
